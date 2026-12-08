@@ -98,9 +98,7 @@ export function App() {
 
       <aside className="hidden w-60 shrink-0 flex-col border-r border-sidebar-border bg-sidebar md:flex">
         <div className="flex h-15 items-center gap-2.5 border-b border-sidebar-border px-4">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-sm font-bold text-primary-foreground shadow-xs">
-            AI
-          </div>
+          <img src="/icon.svg" alt="" className="h-8 w-8 shrink-0 rounded-lg shadow-xs" />
           <div className="leading-tight">
             <div className="text-sm font-bold">会话导出器</div>
             <div className="text-[11px] text-muted-foreground">Lilyco · 本地只读</div>
